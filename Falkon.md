@@ -1,9 +1,12 @@
-Clean & simple Object-Mapping (OM) to talk with the database for Android & Kotlin
+Clean & simple API to talk with the database (for Android & Kotlin)
 
 ##Design Principles
- - Domain models are untouched (no annotations, no classes to be extend)
- - No implicit joins (relationships are not managed; this is not an ORM, just an OM) 
- - No active record pattern (no magic behind the scenes. everything is explicit)
- - Minimal reflection (can be completely eschewed if desired)
- - Generated SQL should be as clean as handwritten SQL (can be logged & understand what is being done)
- - Should be able to talk with different database engines/abstractions
+ - Should let domain models untouched
+ - Should keep reflection to a minimum<sup>1</sup>
+ - Should generate SQL that is as clean as handwritten SQL
+ - Should be able to talk with different database engines
+ - Should be modular to let the users pick & choose the functionalities they want
+ - Should let users write raw SQL if they desire
+ - Shouldn't do implicit joins
+
+<sup>1</sup> Reflection can be completely removed if need be
