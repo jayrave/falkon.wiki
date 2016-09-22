@@ -1,4 +1,3 @@
-#Falkon
 Clean & simple Object-Mapping (OM) to talk with the database for Android & Kotlin
 
 ##Design Principles
